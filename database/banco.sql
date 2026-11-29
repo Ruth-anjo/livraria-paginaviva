@@ -1,7 +1,3 @@
-
-CREATE DATABASE IF NOT EXISTS livraria_online;
-USE livraria_online;
-
 CREATE TABLE clientes (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
@@ -21,6 +17,7 @@ CREATE TABLE livros (
     sinopse TEXT,
     capa_url VARCHAR(255)
 );
+
 CREATE TABLE pedidos (
     id INT AUTO_INCREMENT PRIMARY KEY,
     cliente_id INT NOT NULL,
@@ -43,4 +40,4 @@ CREATE TABLE itens_pedido (
 INSERT INTO livros (titulo, autor, categoria, preco, estoque, sinopse) VALUES
 ('Dom Casmurro', 'Machado de Assis', 'Romance', 34.90, 15, 'Clássico da literatura brasileira.'),
 ('O Pequeno Príncipe', 'Antoine de Saint-Exupéry', 'Infantil', 29.90, 25, 'História poética sobre amizade e amor.'),
-('Clean Code', 'Robert C. Martin', 'Tecnologia', 89.90, 10, 'Boas práticas para desenvolvimento de software.'); 
+('Clean Code', 'Robert C. Martin', 'Tecnologia', 89.90, 10, 'Boas práticas para desenvolvimento de software.');

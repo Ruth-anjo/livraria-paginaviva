@@ -1,4 +1,4 @@
-sql
+
 CREATE DATABASE IF NOT EXISTS livraria_online;
 USE livraria_online;
 
